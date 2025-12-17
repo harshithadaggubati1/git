@@ -1,0 +1,1 @@
+print("hello + entry course")
